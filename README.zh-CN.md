@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**　|　**[拏舟入雪](https://juewu.kapitec.app/)** · [备用入口](https://juewu.vercel.app/) · [直达终章](https://juewu.kapitec.app/#ending) · [终章备用入口](https://juewu.vercel.app/#ending)
 
-**[阅读公众号全文 · 18 张配图](docs/article.zh-CN.md)**　·　**[观看完整视频 · 5:46](https://raw.githubusercontent.com/mvpmark/west-lake-snow-bricks/main/docs/media/bilibili.mp4)**　·　[离线图文 HTML](docs/article.zh-CN.html)
+**[阅读公众号全文 · 18 张配图](docs/article.zh-CN.md)**　·　**[观看完整视频 · 5:46](https://cdn.jsdelivr.net/gh/mvpmark/west-lake-snow-bricks@ff44583d280a66afd740960fea872ec9a59984ac/docs/media/bilibili.mp4)**　·　[下载 MP4](https://raw.githubusercontent.com/mvpmark/west-lake-snow-bricks/main/docs/media/bilibili.mp4)　·　[离线图文 HTML](docs/article.zh-CN.html)
 
-[![点击观看《湖心亭看雪》B 站横屏完整版，中文双人对谈，5 分 46 秒。](docs/media/bilibili-cover.jpg)](https://raw.githubusercontent.com/mvpmark/west-lake-snow-bricks/main/docs/media/bilibili.mp4)
+[![点击观看《湖心亭看雪》B 站横屏完整版，中文双人对谈，5 分 46 秒。](docs/media/bilibili-cover.jpg)](https://cdn.jsdelivr.net/gh/mvpmark/west-lake-snow-bricks@ff44583d280a66afd740960fea872ec9a59984ac/docs/media/bilibili.mp4)
 
-B 站横屏讲解片采用中文双人对谈。点击封面打开 MP4（960 × 540，17.5 MB），部分浏览器会直接下载。克隆仓库后，保留同目录的 media 文件夹，打开 [video.html](docs/video.html) 即可离线观看。
+点击封面播放 B 站横屏讲解片，中文双人对谈，960 × 540，17.5 MB。在线播放由 jsDelivr 读取 GitHub 仓库中的同一份视频。克隆仓库后，打开 [docs/video.html](docs/video.html) 即可离线观看。
 
 网页游戏另有独立音轨，金陵客与舟子的可选对白由 Gemini TTS 合成，配乐和环境音来自 Sound。
 

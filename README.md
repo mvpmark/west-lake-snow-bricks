@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)　|　**[Play in your browser](https://juewu.kapitec.app/)** · [Mirror](https://juewu.vercel.app/) · [Skip to the finale](https://juewu.kapitec.app/#ending) · [Finale mirror](https://juewu.vercel.app/#ending)
 
-**[Read the WeChat article in Chinese · 18 illustrations](docs/article.zh-CN.md)**　·　**[Watch the full video · 5:46](https://raw.githubusercontent.com/mvpmark/west-lake-snow-bricks/main/docs/media/bilibili.mp4)**　·　[Offline HTML](docs/article.zh-CN.html)
+**[Read the WeChat article in Chinese · 18 illustrations](docs/article.zh-CN.md)**　·　**[Watch the full video · 5:46](https://cdn.jsdelivr.net/gh/mvpmark/west-lake-snow-bricks@ff44583d280a66afd740960fea872ec9a59984ac/docs/media/bilibili.mp4)**　·　[Download MP4](https://raw.githubusercontent.com/mvpmark/west-lake-snow-bricks/main/docs/media/bilibili.mp4)　·　[Offline article](docs/article.zh-CN.html)
 
-[![Watch the full 5:46 video in Mandarin. The brick pavilion opens to reveal its layers.](docs/media/bilibili-cover.jpg)](https://raw.githubusercontent.com/mvpmark/west-lake-snow-bricks/main/docs/media/bilibili.mp4)
+[![Watch the full 5:46 video in Mandarin. The brick pavilion opens to reveal its layers.](docs/media/bilibili-cover.jpg)](https://cdn.jsdelivr.net/gh/mvpmark/west-lake-snow-bricks@ff44583d280a66afd740960fea872ec9a59984ac/docs/media/bilibili.mp4)
 
-The widescreen Bilibili video pairs two Mandarin speakers. Select the cover to open the MP4 (960 × 540, 17.5 MB). Some browsers download it. To watch offline after cloning, open [video.html](docs/video.html) with the media folder alongside it.
+Select the cover to watch a two-person conversation in Mandarin. This widescreen Bilibili edition (960 × 540, 17.5 MB) streams from the GitHub file via jsDelivr. To watch offline after cloning, open [docs/video.html](docs/video.html).
 
 The game has its own soundtrack, with optional Gemini TTS dialogue and music and ambience created with Sound.
 
