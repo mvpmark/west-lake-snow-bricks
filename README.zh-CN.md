@@ -2,13 +2,21 @@
 
 [English](README.md) · **简体中文**　|　**[拏舟入雪](https://juewu.kapitec.app/)** · [备用入口](https://juewu.vercel.app/) · [直达终章](https://juewu.kapitec.app/#ending) · [终章备用入口](https://juewu.vercel.app/#ending)
 
-[![舟头一盏灯。隔着积雪的湖面，能看见湖心亭檐下的灯火。](docs/images/cover.jpg)](https://juewu.kapitec.app/)
+**[阅读公众号全文 · 18 张配图](docs/article.zh-CN.md)**　·　**[观看完整视频 · 5:46](https://raw.githubusercontent.com/mvpmark/west-lake-snow-bricks/main/docs/media/bilibili.mp4)**　·　[离线图文 HTML](docs/article.zh-CN.html)
+
+[![点击观看《湖心亭看雪》B 站横屏完整版，中文双人对谈，5 分 46 秒。](docs/media/bilibili-cover.jpg)](https://raw.githubusercontent.com/mvpmark/west-lake-snow-bricks/main/docs/media/bilibili.mp4)
+
+B 站横屏讲解片采用中文双人对谈。点击封面打开 MP4（960 × 540，17.5 MB），部分浏览器会直接下载。克隆仓库后，保留同目录的 media 文件夹，打开 [video.html](docs/video.html) 即可离线观看。
+
+网页游戏另有独立音轨，金陵客与舟子的可选对白由 Gemini TTS 合成，配乐和环境音来自 Sound。
 
 张岱说自己「独往」。几行之后，他望向白茫茫的湖面，数出「舟中人两三粒」。一个人站在哪里，才能把自己也看成其中一粒？
 
 **第三卷 3.1** 把这个问题放进一程约五分钟的夜航。拢炭，过湖，上亭，与金陵客饮三大白。第一杯看见自己的手。第二杯从对座望来，才看清自己也是从风雪里走进来的一位客人。到第三杯，主客都在一张毡上。
 
 ## 第一次游玩
+
+[![舟头一盏灯。隔着积雪的湖面，能看见湖心亭檐下的灯火。](docs/images/cover.jpg)](https://juewu.kapitec.app/)
 
 1. 点「拏舟入雪」。按住圆钮，等圆弧走满再松手。轻点一次也能自动做完，键盘可用空格或回车。
 2. 拖动环顾，轻点两次空白处回正。在湖上选一处景，再凝望。上岸后按住「踏雪」，途中可辨足迹、听檐铃、读柱联。
@@ -107,5 +115,5 @@ node art/cabinet.mjs
 
 - 底本为张岱[《湖心亭看雪》](https://zh.wikisource.org/wiki/湖心亭看雪)，参读[《西湖梦寻》卷三](https://zh.wikisource.org/wiki/西湖夢尋/卷3#湖心亭)。原文止于舟子的独白。递火是游戏续笔，以[《金刚经》](https://zh.wikisource.org/wiki/金剛般若波羅蜜經_%28鳩摩羅什%29)读这一刻，是本作的创作选择。
 - 岛岸、堤桥与现存亭阁轮廓依据现代地图。行舟路线、明末建筑细节、服饰与雪夜布景是艺术推想。终章叠合 2024 年 3 月 3 日 Sentinel-2A 的 51RTP 影像，每像元 10 米，无法分辨舟中人。可打开[湖山沙盘](https://juewu.vercel.app/#relief)，参阅[调查与精度说明](research/依据与取舍.md)。
-- 金陵客与舟子的可选对白用 Gemini TTS 合成，分别采用 Iapetus 与 Algenib。配乐和环境音来自 Sound。仓库含选用的两段对白原声、游戏音频和口型曲线。未剪辑的 Sound 工程、旧版独立图册和影片成片不在本仓库中。
+- 金陵客与舟子的可选对白用 Gemini TTS 合成，分别采用 Iapetus 与 Algenib。配乐和环境音来自 Sound。仓库含选用的两段对白原声、游戏音频和口型曲线。仓库附独立的 5 分 46 秒讲解片。原版终章影片、未剪辑的原始音频和旧版独立图册未收录。
 - [署名与权利说明](CREDITS.md) · [第三方许可](licenses/) · [地图处理脚本](research/)。本作与乐高集团无关联。数字异形件未经实体拼搭与承重验证。仓库没有为整个项目授予统一许可。

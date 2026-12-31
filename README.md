@@ -2,7 +2,13 @@
 
 **English** · [简体中文](README.zh-CN.md)　|　**[Play in your browser](https://juewu.kapitec.app/)** · [Mirror](https://juewu.vercel.app/) · [Skip to the finale](https://juewu.kapitec.app/#ending) · [Finale mirror](https://juewu.vercel.app/#ending)
 
-[![The opening view of West Lake. A lantern glows at the bow of a small brick boat in front of a snow-covered island.](docs/images/cover.jpg)](https://juewu.kapitec.app/)
+**[Read the WeChat article in Chinese · 18 illustrations](docs/article.zh-CN.md)**　·　**[Watch the full video · 5:46](https://raw.githubusercontent.com/mvpmark/west-lake-snow-bricks/main/docs/media/bilibili.mp4)**　·　[Offline HTML](docs/article.zh-CN.html)
+
+[![Watch the full 5:46 video in Mandarin. The brick pavilion opens to reveal its layers.](docs/media/bilibili-cover.jpg)](https://raw.githubusercontent.com/mvpmark/west-lake-snow-bricks/main/docs/media/bilibili.mp4)
+
+The widescreen Bilibili video pairs two Mandarin speakers. Select the cover to open the MP4 (960 × 540, 17.5 MB). Some browsers download it. To watch offline after cloning, open [video.html](docs/video.html) with the media folder alongside it.
+
+The game has its own soundtrack, with optional Gemini TTS dialogue and music and ambience created with Sound.
 
 Zhang Dai says he went alone. A few lines later, looking out over the white lake, he counts “two or three grains” in his boat. Where would you have to stand to see yourself as one of them?
 
@@ -11,6 +17,8 @@ Zhang Dai says he went alone. A few lines later, looking out over the white lake
 The game is in Chinese. The models, scripts and source for the self-contained browser edition are here. No account, API keys or live map service are needed to play.
 
 ## Take the boat
+
+[![The opening view of West Lake. A lantern glows at the bow of a small brick boat in front of a snow-covered island.](docs/images/cover.jpg)](https://juewu.kapitec.app/)
 
 1. Choose **拏舟入雪**. Hold the round control and let go when the circle fills. A single tap completes the same gesture. Space and Enter also work.
 2. Drag to look around. On the water, choose a sight and linger. On land, hold **踏雪** to walk. Look for tracks, a bell under the eaves and the couplet on the pillars.
@@ -111,5 +119,5 @@ The first command assembles and tests `work/turn/OneLake.blend` and `work/turn/H
 
 - The story follows Zhang Dai’s [《湖心亭看雪》](https://zh.wikisource.org/wiki/湖心亭看雪), read alongside [《西湖梦寻》](https://zh.wikisource.org/wiki/西湖夢尋/卷3#湖心亭). His essay ends with the boatman’s words. The extended encounter with the brazier and the reading of the [*Diamond Sutra*](https://zh.wikisource.org/wiki/金剛般若波羅蜜經_%28鳩摩羅什%29) are interpretations made for this game.
 - Today’s mapped island, bridges and pavilion footprint anchor the model. The route, late-Ming roof structure, costumes, snow and staging are artistic choices. The satellite layer comes from **3 March 2024**, Sentinel-2A tile 51RTP at 10 m per pixel. It cannot resolve the people in a boat. Explore the [terrain table](https://juewu.vercel.app/#relief) or read the [source notes and survey limits](research/依据与取舍.md).
-- The two optional Mandarin lines use Gemini TTS voices Iapetus and Algenib. Sound supplied the music and ambience. The selected dialogue takes, playback audio and lip curves are included. Original unedited Sound sessions, earlier editions’ companion publications and film exports are outside this source tree.
+- The two optional Mandarin lines use Gemini TTS voices Iapetus and Algenib. Sound supplied the music and ambience. The selected dialogue takes, playback audio and lip curves are included. The repository includes the separate 5:46 walkthrough. The original finale film, unedited audio sessions and earlier companion books are outside the source tree.
 - [Credits and rights](CREDITS.md) · [Third-party notices](licenses/) · [Map processing scripts](research/). The project is independent of the LEGO Group. The custom digital pieces have not been tested for physical fit or structural stability. No blanket license is granted for the whole project.
