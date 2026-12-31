@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<title>积木西湖 · 湖山沙盘</title>
+<meta name="theme-color" content="#0a1924">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23184454'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='9' fill='%23ebc680'/%3E%3Cellipse cx='16' cy='14' rx='8' ry='6' fill='%234e889d'/%3E%3C/svg%3E">
+<style>__STYLE__</style>
+</head>
+<body>
+<main>
+ <section id="stage" aria-label="旋转看西湖">
+  <canvas id="board" role="img" tabindex="0" aria-label="三维积木西湖。拖动旋转，点板面选位置。左右键旋转，上下键俯仰，加减键缩放，数字零复位。"></canvas>
+  <svg id="thread" aria-hidden="true"><path/><g id="eye"></g></svg>
+  <div id="labels"></div>
+  <button id="north" title="摆正北向" aria-label="摆正北向">
+   <svg viewBox="0 0 68 68" aria-hidden="true">
+    <circle cx="34" cy="34" r="31"/>
+    <circle cx="34" cy="34" r="27" stroke-dasharray=".6 6.47"/>
+    <path id="needle" d="M34 12 27 36 34 33 41 36Z M34 57 27 39 34 36 41 39Z"/>
+    <circle cx="34" cy="34" r="2" fill="#ffe3aa"/>
+   </svg><span>北</span>
+  </button>
+  <div id="tools">
+   <button id="level" title="从正上方看" aria-label="切换俯视" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5Z M2 12l10 5 10-5 M2 16l10 5 10-5"/></svg><span>俯看</span></button>
+   <button id="mark" title="地名标注" aria-label="地名标注" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M12 22c0 0-7-8-7-13a7 7 0 1 1 14 0c0 5-7 13-7 13Z"/><circle cx="12" cy="9" r="2.67"/></svg><span>藏签</span></button>
+   <button id="home" title="复位" aria-label="复位"><svg viewBox="0 0 24 24"><path d="M4 10a8.22 8.22 0 1 1 2.6 8.16 M3 4.5 4 10l5.7-.91"/></svg><span>复位</span></button>
+  </div>
+  <div id="scalebox"><div id="ruler"></div><span id="unit"></span></div>
+  <div id="zoom">
+   <button id="out" title="拉远" aria-label="拉远">−</button>
+   <output id="ratio" aria-label="缩放">1×</output>
+   <button id="in" title="拉近" aria-label="拉近">＋</button>
+  </div>
+  <div id="loading" role="status">正在排布湖山…</div>
+ </section>
+ <aside>
+  <div class="mast"><h1>积木西湖</h1><small>取景记　／　四点一八公里</small></div>
+  <section id="details">
+   <nav aria-label="取景地点"><button id="prev" aria-label="上一处">‹</button><div id="choose">
+    <label id="place" for="list">湖山全览</label>
+    <select id="list" aria-labelledby="place"></select>
+   </div><button id="next" aria-label="下一处">›</button></nav>
+   <div id="info" aria-live="polite">
+    <p id="where"></p><p id="text"></p>
+   </div>
+   <button id="visit" hidden>入景细看　↗</button>
+  </section>
+  <div class="adjust">
+   <label for="gain">山势起伏</label><input id="gain" type="range" min="1" max="8" step="1" value="4"><output for="gain" id="magnify">4 倍</output>
+  </div>
+  <div class="strip">
+   <button id="measure" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="4" cy="18" r="2.3"/><path d="m6 17 12-10"/><circle cx="20" cy="6" r="2.3"/></svg><span>牵线量距</span></button>
+   <button id="help"><svg viewBox="0 0 24 24"><path d="M3 4q5-.8 9 2 4-2.8 9-2v15q-5-1-9 2-4-3-9-2Z M12 6v15"/></svg>看图法</button>
+  </div>
+  <p class="sources">© OpenStreetMap contributors · Copernicus</p>
+ </aside>
+</main>
+<dialog id="notes" aria-labelledby="guide">
+ <form method="dialog"><button aria-label="合上说明">合上</button></form>
+ <h2 id="guide">看图法</h2>
+ <p>一张漆盘，两道长堤。水面上找一只小舟，再从船头望向湖心亭。</p>
+ <h3>转动与入景</h3>
+ <p>拖动转向，滚轮或双指缩放。双指一起移动，或按住 Shift 拖动平移。点盘面可移到该处，点「北」摆正朝向。标签会随视野疏密取舍，地名框中可以直接选景。</p>
+ <p id="journey">听过舟子的话后，回到游戏中这张沙盘，选中地名即可入景重游。</p>
+ <p>键盘可用方向键、加减键和数字零控制沙盘。用方括号切换地点，按 M 牵线，按 Esc 收线。</p>
+ <h3>一线两钉</h3>
+ <p>点「牵线量距」，再依次点两处或从地名框选择。金线量两地的水平直线距离。再点一下另起一线。整十米读数为约数，无法用来导航。</p>
+ <h3>缩在一格里的山与水</h3>
+ <p>漆盘以内，东西南北各跨 4.18 公里，和「今昔叠图」的西湖图幅一致。每边 152 格，一格 27.5 米，一层薄片约合 11 米。滑块改变山的竖向比例。水色依离岸远近配色，并不表示水深。</p>
+ <p>湖山参照经过平滑的现代地表高程，湖面为零，东岸楼群压低。卫星绿光与近红外的差别只参与岸上的配色。堤岸取整到格，桥、塔、舟、亭和三潭放大成标物，地名间距离用格化前的参考点计算。阮公墩依故事年代略去。</p>
+ <p class="links"><a href="WestLake.html">今昔叠图</a>　<a href="index.html">回到图录</a></p>
+ <p class="source">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>. 地图数据与格化程序随作品源文件提供。Contains modified Copernicus Sentinel data 2024. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA. All rights reserved.</p>
+</dialog>
+<script type="application/json" id="meta">__META__</script>
+<script type="application/octet-stream" id="terrain">__GRID__</script>
+<script type="application/octet-stream" id="wasm">__WASM__</script>
+<script>__BUNDLE__</script>
+</body>
+</html>

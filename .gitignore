@@ -1,0 +1,17 @@
+node_modules/
+work/
+dist/
+*.blend1
+*.blend2
+*.tmp
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local service configuration and credentials
+.env
+.env.*
+.vercel/
+*.pem
+*.key
+.DS_Store

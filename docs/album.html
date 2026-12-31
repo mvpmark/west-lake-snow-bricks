@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1a23">
+<title>湖心亭看雪 · 积木西湖图录</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%238c392c'/%3E%3Cpath fill='none' stroke='%23ffecc9' stroke-width='1.6' d='M3 13Q16 12 16 4Q16 12 29 13M4 16H28M9 16V27M23 16V27M5 27H27'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Plum;src:url(data:font/woff2;base64,__BRUSH__)}
+@font-face{font-family:Book;src:url(data:font/woff2;base64,__SERIF__);font-weight:200 900;font-display:swap}
+:root{--gold:#efcb8a;--fine:#a5bac3;--line:#bbd4d433;--margin:clamp(24px,4.4vw,104px);--gap:clamp(25px,3.66vw,89px);color-scheme:dark;font-family:Book,STSong,"Noto Serif CJK SC",serif;color:#fbf6e7;background:#091922}
+*{box-sizing:border-box}
+html{min-height:100%;background:radial-gradient(ellipse at 48% -18%,#264858 0,#102939 45%,#091922 81%)}
+body{margin:0;padding:max(0px,env(safe-area-inset-top)) max(var(--margin),env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(var(--margin),env(safe-area-inset-left));min-height:100dvh;height:max(645px,100dvh);display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:clamp(13px,2.4dvh,38px);max-width:2470px;margin-inline:auto}
+a,button{color:inherit;font:inherit;font-weight:500;letter-spacing:.09em;text-decoration:none;cursor:pointer;border:0;background:none;padding:0;touch-action:manipulation;transition:color .2s}
+a:hover,button:hover{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+h1,h2,p{margin:0;font-weight:500}
+header,.brand,nav,header a,.tools,.tools a,.caption-top,.shelf,.actions,.actions button,.keys,.zoom-ui,.zoom-ui a,.zoom-ui button{display:flex;align-items:center}
+header{justify-content:space-between;border-bottom:1px solid var(--line);height:clamp(74px,10.76dvh,111px);gap:1em}
+.brand{gap:clamp(13px,1.087vw,26px)}
+h1{font-family:Plum,serif;letter-spacing:.062em;font-size:clamp(28px,2.53vw,51px)}
+.seal{font-style:normal;line-height:1.21;color:#ffe6c2;font-size:11px;letter-spacing:.12em;background:#943b2f;border:1px solid #ce765a;box-shadow:0 0 0 2px #792e25;writing-mode:vertical-rl;padding:3px 2px;transform:rotate(2.2deg)}
+.brand span:last-child{color:var(--fine);letter-spacing:.176em;font-size:14px}
+nav{gap:clamp(23px,2.86vw,64px);font-size:clamp(14px,1vw,19px)}
+nav a{height:38px;position:relative;color:#c4d2d8;white-space:nowrap}
+nav a.here{color:var(--gold)}
+nav a.here:after{content:'';position:absolute;height:1.5px;background:currentColor;top:100%;width:58%;left:20%}
+header .destinations{display:flex;align-items:center;gap:clamp(18px,2vw,50px);font-size:clamp(14px,1vw,21px);color:#c9dbdf}
+header .destinations a{white-space:nowrap}
+header .play{gap:10px;color:var(--gold);font-size:clamp(14px,1vw,21px);letter-spacing:.151em}
+svg{width:1.39em;height:1.39em;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4;flex:none}
+main{display:grid;grid-template-columns:1fr clamp(265px,22vw,461px);gap:var(--gap);height:100%;min-height:0;min-width:0}
+figure{position:relative;isolation:isolate;background:#0717226b;margin:0;min-width:0;min-height:0;overflow:hidden;touch-action:pan-y;display:grid;place-items:center}
+#view{position:absolute;inset:0;cursor:zoom-in;user-select:none;display:grid;place-items:center;overflow:hidden;touch-action:pan-y}
+#view:focus-visible{outline-offset:-5px}
+#photo{position:absolute;left:50%;top:50%;display:block;max-width:none;max-height:none;box-shadow:0 7px 34px #01091040;transition:opacity .3s ease;transform:translate(-50%,-50%);-webkit-user-drag:none}
+#photo.low{opacity:.45;filter:blur(7px)}
+#lens{position:absolute;right:16px;bottom:16px;background:#091c29b8;color:#e8e5d6;border-radius:100%;display:grid;place-items:center;height:42px;aspect-ratio:1;box-shadow:0 0 0 1px #ecf6f154}
+#lens svg{width:19px;height:19px}
+article{position:relative;display:flex;flex-direction:column;justify-content:center;padding-block:clamp(7px,1.88vh,37px)}
+.caption-top{gap:1.217em;color:var(--gold);font-weight:500;font-size:clamp(13px,.918vw,20px);letter-spacing:.176em}
+.caption-top:before{content:'';height:1px;width:2.7em;background:#dcbe8b9e}
+h2{font-family:Book,serif;letter-spacing:.1em;line-height:1.394;font-size:clamp(32px,2.767vw,64px);margin-top:clamp(15px,2.96dvh,54px)}
+#note{font-size:clamp(15px,1.174vw,24px);color:#e6e7de;letter-spacing:.054em;line-height:2.015;margin-top:clamp(16px,2.666dvh,47px);text-align:justify}
+.provenance{margin-top:clamp(21px,4.146dvh,65px);display:flex;flex-wrap:wrap;align-items:center;gap:1.14em;color:#afc7d2;letter-spacing:.066em;font-size:clamp(12px,.912vw,19px);line-height:1.81}
+#source{font-size:1.02em;color:#cadddf}
+#dimensions{font-family:Georgia,serif;letter-spacing:.055em}
+.tools{margin-top:clamp(11px,2dvh,24px);gap:1.417em;color:#eccd98;letter-spacing:.05em}
+.tools a,.tools button{display:inline-flex;align-items:center;gap:.584em;font-size:clamp(13px,.961vw,20px);min-height:37px}
+.tools a svg,.tools button svg{width:1.3em;height:1.3em}
+.actions{margin-top:clamp(19px,5dvh,68px);border-top:1px solid var(--line);padding-top:clamp(14px,2.4dvh,35px);gap:1.116em}
+.count{font-size:clamp(24px,1.86vw,42px);font-family:Georgia,serif;font-variant-numeric:tabular-nums;letter-spacing:.071em;color:var(--gold);margin-right:auto}
+.count small{font-size:.613em;color:var(--fine)}
+.actions button,.zoom-ui button{display:grid;place-items:center;border-radius:50%;border:1px solid #dec79863;width:clamp(41px,3.2vw,64px);aspect-ratio:1}
+.shelf{min-width:0;overflow-x:auto;overscroll-behavior:contain;scrollbar-width:none;gap:clamp(6px,.567vw,13px);padding:4px}
+.shelf::-webkit-scrollbar{display:none}
+.shelf a{position:relative;display:block;width:calc((100% - 29 * clamp(6px,.567vw,13px)) / 30);min-width:37px;aspect-ratio:1;opacity:.566;flex:none;line-height:0}
+.shelf a img{display:block;width:100%;height:100%;object-fit:cover}
+.shelf a:is(.here,:hover,:focus){opacity:1}
+.shelf a.here{outline-offset:2px;outline:1px solid var(--gold)}
+.shelf a.here:after{content:'';position:absolute;inset:0;border:1px solid #ebc285b3}
+footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.36em;font-size:clamp(10px,.74vw,16px);letter-spacing:.036em;color:#9bb2bf;line-height:1.43}
+footer a{letter-spacing:inherit}
+#folios{display:inline-flex;gap:1.32em;color:#d6bd95;white-space:nowrap;letter-spacing:.126em;font-size:1.206em}
+#folios a{display:inline-flex;gap:.45em;align-items:center;min-height:24px}
+#folios svg{width:1.26em;height:1.26em}
+@media(min-width:816px) and (max-width:1129px){footer span:first-child{display:none}}footer span:first-child{font-size:1.17em;letter-spacing:.125em}
+.zoom-ui{display:none}
+.immersed{overflow:hidden;touch-action:none}
+.immersed figure{position:fixed;inset:0;height:auto;width:auto;min-height:0;z-index:20;background:#04101b;touch-action:none}
+.immersed #view{cursor:grab;touch-action:none}
+.immersed #view:active{cursor:grabbing}
+.immersed #lens{display:none}
+.immersed .zoom-ui{display:flex;position:absolute;gap:10px;right:max(2vw,env(safe-area-inset-right),16px);top:max(3vh,env(safe-area-inset-top),12px);user-select:none}
+.zoom-ui button{background:#071925b5;font:21px/1 system-ui,sans-serif;padding-left:1.45px;backdrop-filter:blur(5px)}
+.zoom-ui #minimise{margin-left:.5em}
+.zoom-ui #minimise svg{width:1.1em;height:1.1em}
+#pan-hint{position:absolute;bottom:5vh;left:50%;transform:translateX(-50%);pointer-events:none;white-space:nowrap;font-size:14px;color:#fff9ec;background:#010e1abe;padding:.52em 1.24em;letter-spacing:.144em;border:1px solid #edd39254;border-radius:2em;transition:opacity .32s}
+#pan-hint[hidden]{display:none}
+@media(max-width:1080px){.brand span:last-child{display:none}header{gap:1.362em}nav{gap:1.27em}.tools{gap:1.225em}.shelf a{min-width:36px}}
+@media(max-width:815px),(max-aspect-ratio:10/11){
+ :root{--margin:4.27vw}body{height:auto;min-height:100dvh;gap:16px;display:flex;flex-direction:column}
+ header{height:auto;flex-wrap:wrap;padding:20px 0 11px;gap:11px}.brand span:last-child{display:none}
+ .brand{gap:13px}h1{font-size:31px}nav{order:5;width:100%;justify-content:space-between;font-size:13.8px;gap:9px}nav a{height:36px}
+ header .play{font-size:13px;gap:4px}header .destinations{gap:17px;font-size:13px}main{display:flex;flex-direction:column;gap:17px}figure{width:100%;height:min(62vw,47dvh);min-height:228px}
+ #lens{width:35px;height:auto;right:9px;bottom:9px}article{display:grid;align-items:center;grid-template-columns:1fr auto;gap:7px 12px;padding:0;position:relative}
+ .caption-top{font-size:12px;grid-row:1;grid-column:1;letter-spacing:.104em;gap:9px}
+ h2{margin:0;font-size:clamp(26px,5vw,36px);grid-column:1/2;grid-row:2;letter-spacing:.049em}
+ #note{grid-column:1/-1;grid-row:3;margin:0;font-size:clamp(14px,2.94vw,17px);line-height:1.984;min-height:5.65em}
+ .provenance{margin:0;grid-column:1;grid-row:4;font-size:12px;gap:2px 13px;line-height:1.38}
+ .tools{margin:0;grid-column:2;grid-row:4;gap:14px;justify-self:end}.tools button,.tools a{font-size:12px;gap:5px}
+ .actions{margin:0;grid-column:2;grid-row:1/3;border:0;padding-top:9px;gap:8px;justify-content:flex-end}.actions button{width:37px}
+ .count{font-size:18px;letter-spacing:.02em;margin:0 3px 0 0}.count small{font-size:12px}
+ footer{margin-top:auto;padding-top:7px;font-size:10px;gap:6px}.shelf{padding-inline:4px}.shelf a{min-width:clamp(59px,16.11vw,78px)}
+ #folios{font-size:12px;order:-1;gap:18px;width:100%;border-bottom:1px solid var(--line);padding:5px 0 12px;margin-bottom:6px}#folios a{min-height:29px}
+}
+@media(max-width:440px){
+  h1{font-size:28px}.brand{gap:10px}header .play svg{display:none}
+  header .destinations,header .play{gap:15px;font-size:13px;letter-spacing:.067em}header .destinations a{letter-spacing:.05em}
+ }
+@media(max-width:372px){header .play svg{display:none}header .play,header .destinations{font-size:12px;letter-spacing:.023em}header .destinations{gap:11px}.seal{display:none}.tools button{display:none}.actions{gap:6px}.count{font-size:16px}.actions button{width:35px}nav{font-size:13px}.brand{gap:9px}h1{font-size:27px}}
+@media(max-height:556px) and (min-width:642px) and (min-aspect-ratio:3/2){
+ body{min-height:100vh;height:max(337px,100dvh);display:grid;gap:6px;padding-bottom:6px;grid-template-rows:auto minmax(0,1fr) auto}
+ header{height:46px;padding:0;gap:12px;flex-wrap:nowrap}header .play{gap:9px}header .play svg{display:none}
+ header .destinations,header .play{font-size:12px;gap:16px}header .destinations a{letter-spacing:.025em} h1{font-size:22px}nav{width:auto;gap:1.46em;order:0;font-size:12px}nav a{height:28px}
+ .seal{display:none}main{display:grid;grid-template-columns:1fr 245px;gap:20px;min-height:0}figure{height:100%;min-height:0}
+ article{display:flex;align-items:flex-start;gap:5px;min-height:0;overflow:auto;padding:0;justify-content:safe center}.caption-top{font-size:11px}
+ h2{font-size:21px;margin:3px 0}#note{font-size:12px;line-height:1.73;min-height:0;margin:0}
+ .provenance{font-size:10px;margin:0;gap:7px}.tools{margin:0;gap:14px}
+ .tools button{display:none}.actions{align-self:flex-end;margin:-41px 0 3px;min-height:34px;padding:0;justify-content:flex-end;border:0;gap:7px}
+ .actions .count{margin:0 3px 0 0;font-size:16px}.actions button{width:32px}
+ .shelf,#folios{display:none}footer{padding-top:0;gap:2px;font-size:9px}footer span:first-child{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(min-width:816px) and (max-width:998px){
+ header{gap:.56em}nav{gap:1em;font-size:13px}
+ header .play,header .destinations{gap:.67em;font-size:13px}
+ .brand{gap:10px}h1{font-size:29px}
+}
+@media(max-width:427px){
+ #folios{gap:clamp(8px,3.7vw,15px);letter-spacing:.06em;flex-wrap:wrap}
+ header nav{gap:4px;font-size:clamp(12px,3.17vw,13px);letter-spacing:0}
+ header nav a{letter-spacing:.036em}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><h1>湖心亭看雪</h1><i class="seal">图录</i><span>积木西湖</span></div>
+ <nav aria-label="图录篇目"><a href="#01">雪夜入湖</a><a href="#05">亭中相遇</a><a href="#11">湖山远近</a><a href="#19">拼搭台</a><a href="#28">一芥一舟</a></nav>
+ <div class="destinations"><a href="./WestLake.html" id="survey">今昔叠图</a><a class="play" href="../Huxinting.html">拏舟入雪<svg viewBox="0 0 24 24"><path d="M3 12h18M13 5l8 7-8 7"/></svg></a></div>
+</header>
+<main>
+ <figure>
+  <div id="view" role="button" aria-label="放大看图" tabindex="0"><img id="photo" alt="" draggable="false"><span id="lens"><svg viewBox="0 0 24 24"><path d="M9.6 4H4v5.6M20 9.6V4h-5.6M4 14.4V20h5.6M14.4 20H20v-5.6"/></svg></span></div>
+  <div class="zoom-ui"><button aria-label="缩小" id="minus">−</button><button aria-label="放大" id="plus">＋</button><button id="minimise" aria-label="退出放大"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
+  <span id="pan-hint" hidden>滚轮或双指缩放　·　拖动细看</span>
+ </figure>
+ <article aria-live="polite">
+  <div class="caption-top"></div>
+  <h2 id="title"></h2>
+  <p id="note"></p>
+  <div class="provenance"><span id="source"></span><span id="dimensions"></span></div>
+  <div class="tools">
+   <button id="grow"><svg viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="6.8"/><path d="m16 16 5 5M8 10.7h5.3M10.7 8v5.3"/></svg>细看</button>
+   <a id="store" download><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M3 15v5h18v-5"/></svg>存原图</a>
+  </div>
+  <div class="actions"><span class="count"><span id="page"></span> <small>/ 30</small></span>
+   <button aria-label="上一幅" id="prev"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button>
+   <button aria-label="下一幅" id="next"><svg viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button>
+  </div>
+ </article>
+</main>
+<div class="shelf" aria-label="全部图版"></div>
+<footer><span>张岱　《陶庵梦忆》卷三</span>
+<span id="folios"><a href="./Relief.html" id="map-table"><svg viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5Z M2 12l10 5 10-5 M2 16l10 5 10-5"/></svg>湖山沙盘</a><a href="../Entering.mp4" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg>实机节选</a><a href="../Snowbook.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M2 4q6-2 10 1 5-3 10-1v16q-5-2-10 1Q8 18 2 20Zm10 1v16"/></svg>雪夜随行册</a></span><span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a>　·　<a href="../Snowbook.pdf#page=27" target="_blank" rel="noopener">Copernicus DEM</a>　·　Contains modified Copernicus Sentinel data 2024</span></footer>
+<script>
+'use strict'
+const items=__GALLERY__
+const view=document.querySelector('#view'),img=document.querySelector('#photo')
+const $=s=>document.querySelector(s),shelf=$('.shelf')
+const game=location.protocol!=='file:'?'../':'../Huxinting.html'
+const label=n=>('0'+n).slice(-2)
+let now=-1,large=false,scale=1,x=0,y=0,frameWidth,frameHeight,hintTime,revision=0
+const clamp=(v,min,max)=>Math.max(min,Math.min(max,v))
+function resize(){
+ const m=items[now],w=view.clientWidth,h=view.clientHeight
+ if(!m||!w||!h)return
+ const fit=Math.min(w/m.w,h/m.h)
+ frameWidth=m.w*fit;frameHeight=m.h*fit
+ img.style.width=frameWidth+'px';img.style.height=frameHeight+'px'
+ move()
+}
+function move(){
+ const clip=(off,t,frame)=>{
+  const m=Math.max(0,(t*scale-frame)*.5)
+  return clamp(off,-m,m)
+ }
+ x=clip(x,frameWidth,view.clientWidth);y=clip(y,frameHeight,view.clientHeight)
+ img.style.transform='translate(-50%,-50%) translate('+x+'px,'+y+'px) scale('+scale+')'
+}
+const html=document.body
+function enlarge(on){
+ large=on;html.classList.toggle('immersed',on)
+ for(const e of document.querySelectorAll('header,.shelf,article,footer'))e.inert=on
+ view.setAttribute('aria-label',on?'移动图片，按 Esc 退出放大':'放大看图')
+ x=y=0;scale=1;resize()
+ clearTimeout(hintTime)
+ const hint=$('#pan-hint');hint.hidden=!on;hint.style.opacity='1'
+ if(on){
+  hintTime=setTimeout(()=>hint.style.opacity=0,3400)
+  $('#minimise').focus({preventScroll:true})
+ }else view.focus({preventScroll:true})
+}
+function zoom(k,px=innerWidth/2,py=innerHeight/2){
+ const old=scale
+ scale=clamp(scale*k,1,7.5)
+ x=(x-(px-innerWidth/2))*scale/old+px-innerWidth/2
+ y=(y-(py-innerHeight/2))*scale/old+py-innerHeight/2
+ move()
+}
+function turn(i){
+ const j=(items.length+i)%items.length
+ if(now===j)return
+ now=j
+ const id=++revision
+ const o=items[now]
+ const high='./'+o.id+'.png'
+ img.alt='《'+o.name+'》　'+o.note
+ img.src=o.thumb;img.classList.add('low')
+ const src=new Image()
+ src.onload=async()=>{
+  if(id!==revision)return
+  if(src.decode)try{await src.decode()}catch{}
+  if(id!==revision)return
+  img.src=src.src;img.classList.remove('low')
+ }
+ src.onerror=()=>{
+  if(id!==revision)return
+  img.classList.remove('low');$('#dimensions').textContent='解压后可看原图'
+ }
+ src.src=high
+ document.title=o.name+' · 湖心亭看雪'
+ $('.play').setAttribute('href',game+(o.kit?'#kit='+o.kit:''))
+ $('.play').firstChild.nodeValue=o.kit?'去拼这套':'拏舟入雪'
+ $('#title').textContent=o.name
+ $('.caption-top').textContent=o.part
+ $('#note').textContent=o.note
+ $('#page').textContent=label(j+1)
+ $('#source').textContent=typeof o.site==='number'?'Blender　第 '+o.site+' 帧':o.site
+ $('#dimensions').textContent=o.w+' × '+o.h
+ $('#store').href=high;$('#store').download=label(now+1)+' '+o.name+'.png'
+ for(const a of document.querySelectorAll('nav a')){
+  if(a.classList.toggle('here',o.part.slice(2)===a.textContent))a.setAttribute('aria-current','location')
+  else a.removeAttribute('aria-current')
+ }
+ for(const [j,b] of Array.from(shelf.children).entries()){
+  b.classList.toggle('here',j===now)
+  if(j===now){
+   b.setAttribute('aria-current','page')
+   const c=b.getBoundingClientRect(),rect=shelf.getBoundingClientRect()
+   shelf.scrollLeft+=c.left-rect.left-(rect.width-c.width)*.5
+  }else b.removeAttribute('aria-current')
+ }
+ x=y=0;scale=1;resize()
+}
+function read(){
+ const page=Number(location.hash.slice(1))
+ turn(Number.isInteger(page)&&page>=1&&page<=items.length?page-1:0)
+}
+function step(d){
+ const i=(now+d+items.length)%items.length
+ const newHash='#'+label(i+1)
+ try{history.replaceState(null,'',newHash)}
+ catch{location.hash=newHash}
+ turn(i)
+}
+for(const [i,o]of items.entries()){
+ const a=document.createElement('a')
+ a.href='#'+label(i+1);a.title=label(i+1)+'　'+o.name
+ a.innerHTML='<img draggable="false" src="'+o.thumb+'" alt="'+o.name+'">'
+ shelf.append(a)
+}
+const pointers=new Map()
+let initial,dragged=false,downTime=0
+function pinch(){
+ const [a,b]=Array.from(pointers.values())
+ return {d:Math.hypot(a[0]-b[0],a[1]-b[1]),at:[(a[0]+b[0])/2,(a[1]+b[1])/2]}
+}
+view.addEventListener('pointerdown',e=>{
+ if(e.button!==0)return
+ if(!pointers.size){dragged=false;initial=[e.clientX,e.clientY];downTime=performance.now()}
+ else dragged=true
+ view.setPointerCapture(e.pointerId)
+ pointers.set(e.pointerId,[e.clientX,e.clientY])
+})
+view.addEventListener('pointermove',e=>{
+ const prior=pointers.get(e.pointerId)
+ if(!prior)return
+ const before=pointers.size===2&&pinch()
+ pointers.set(e.pointerId,[e.clientX,e.clientY])
+ if(Math.hypot(e.clientX-initial[0],e.clientY-initial[1])>6)dragged=true
+ if(!large)return
+ if(before){
+  const after=pinch()
+  if(before.d>7&&after.d>7){
+   x+=after.at[0]-before.at[0];y+=after.at[1]-before.at[1]
+   zoom(after.d/before.d,...after.at)
+  }
+ }else if(scale>1){
+  x+=e.clientX-prior[0];y+=e.clientY-prior[1];move()
+ }
+})
+view.addEventListener('pointercancel',e=>pointers.delete(e.pointerId))
+view.addEventListener('lostpointercapture',e=>pointers.delete(e.pointerId))
+view.addEventListener('pointerup',e=>{
+ if(!pointers.delete(e.pointerId)||pointers.size)return
+ const dx=e.clientX-initial[0],dy=e.clientY-initial[1]
+ if(dragged){
+  if(scale===1&&Math.abs(dx)>52&&Math.abs(dx)>Math.abs(dy)*1.3&&performance.now()-downTime<973)step(dx<0?1:-1)
+  return
+ }
+ if(!large){enlarge(true);return}
+ if(scale>1){scale=1;x=y=0;move()}else zoom(2.12,e.clientX,e.clientY)
+})
+view.onwheel=e=>{if(large){e.preventDefault();zoom(Math.exp(-e.deltaY*.00161),e.clientX,e.clientY)}}
+window.addEventListener('hashchange',read)
+window.addEventListener('resize',resize)
+if(window.ResizeObserver)new ResizeObserver(resize).observe(view)
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||e.isComposing)return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+ if(e.key==='Escape'&&large)enlarge(false)
+ if((e.key==='Enter'||e.key===' ')&&e.target===view){e.preventDefault();if(!large)enlarge(true);else zoom(scale>1?1/scale:2.15)}
+ if(large&&['=','+','-'].includes(e.key)){e.preventDefault();zoom(e.key==='-'?1/1.5:1.5)}
+})
+$('#grow').onclick=()=>enlarge(true)
+$('#minimise').onclick=()=>enlarge(false)
+$('#minus').onclick=()=>zoom(1/1.5)
+$('#plus').onclick=()=>zoom(1.5)
+$('#next').onclick=()=>step(1)
+$('#prev').onclick=()=>step(-1)
+read()
+</script>
+</body>
+</html>

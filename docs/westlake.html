@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1a23">
+<title>湖心亭看雪 · 今昔叠图</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%238c392c'/%3E%3Cpath fill='none' stroke='%23ffecc9' stroke-width='1.6' d='M3 13Q16 12 16 4Q16 12 29 13M4 16H28M9 16V27M23 16V27M5 27H27'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Plum;src:url(data:font/woff2;base64,__BRUSH__)}
+@font-face{font-family:Book;src:url(data:font/woff2;base64,__SERIF__);font-weight:200 900;font-display:swap}
+:root{--paper:#f9f4e5;--gold:#f2d49b;--blue:#bcd4df;--line:#aeccd536;--tab:#141f2d;--lake:#071a26;--water:#7ef6ef;--outline:#ffd26b;color-scheme:dark;font-family:Book,"Songti SC",serif;color:var(--paper);background:var(--lake);font-size:clamp(14px,1.23vw,19px)}
+*{box-sizing:border-box}
+body{min-height:100dvh;margin:0;padding:max(env(safe-area-inset-top),14px) max(4.1vw,env(safe-area-inset-right)) max(22px,env(safe-area-inset-bottom)) max(4.1vw,env(safe-area-inset-left));background:radial-gradient(ellipse at 18% 19%,#243f50,#0d2636 50%,#071821 96%)}
+[hidden]{display:none!important}
+header,main,footer{margin-inline:auto;width:min(100%,1630px)}
+a,button{font:inherit;color:inherit;font-weight:500;letter-spacing:.096em;text-decoration:none;cursor:pointer;border:0;background:none;padding:0;touch-action:manipulation}
+button:hover,a:hover{color:var(--gold)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:1.5px solid var(--gold);outline-offset:5px}
+h1,h2,h3,p{font-weight:500;line-height:1.7;margin:0}
+header,nav,.brand,.links,nav a,.companion,footer,.switcher,.layer,.key,.points,.channels,.adjust,.levels{display:flex;align-items:center}
+header{justify-content:space-between;border-bottom:1px solid var(--line);padding-block:clamp(4px,1dvh,17px) clamp(16px,2.63dvh,30px)}
+.brand{gap:clamp(14px,1.23vw,22px)}
+.brand strong{font-family:Plum,serif;font-weight:400;font-size:clamp(29px,2.59vw,52px);letter-spacing:.064em}
+.seal{font-style:normal;line-height:1.21;color:#ffe6c2;font-size:11.2px;letter-spacing:.12em;background:#943b2f;border:1px solid #ce765a;box-shadow:0 0 0 2px #792e25;writing-mode:vertical-rl;padding:3px 2px;transform:rotate(2deg)}
+.brand span{font-size:.94rem;color:var(--blue);letter-spacing:.194em}
+nav{font-size:.92rem;gap:2.43em;color:#e5ecea}
+nav a{gap:.61em}
+nav #play{color:var(--gold)}
+.icon{width:1.35em;height:1.35em;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.42;flex:none}
+main{display:grid;grid-template-columns:minmax(417px,min(51.62vw,78.4dvh,830px)) minmax(0,1fr);gap:clamp(30px,5.54vw,113px);align-items:center;max-width:min(1505px,calc(83dvh + 37vw));padding-block:clamp(26px,4.04dvh,57px) clamp(20px,3dvh,53px)}
+figure{margin:0;width:100%;position:relative}
+#glass{position:relative;isolation:isolate;aspect-ratio:1;width:100%;overflow:hidden;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;box-shadow:0 0 0 1px #d5d0af66,0 1.47rem 3.17rem #030f1970;background:#112630;--divide:43%}
+#glass:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
+#glass:active{cursor:grabbing}
+#glass>*{pointer-events:none;position:absolute}
+#glass>img,#edges,#overlay{inset:0;width:100%;height:100%;object-fit:contain}
+#sat{clip-path:inset(0 calc(100% - var(--divide)) 0 0);image-rendering:pixelated}
+#edges{fill:none;stroke-linejoin:round;filter:drop-shadow(0 1px 1px #030706c9)}
+#edges path{vector-effect:non-scaling-stroke}
+#shore{stroke:var(--outline);stroke-width:1.7}
+#trace{stroke:var(--water);stroke-width:1.82;stroke-dasharray:6 3}
+#base{stroke:#fff;stroke-width:1.38}
+body.wide #shore{stroke-width:1.026;opacity:.977}
+body.wide #base{stroke-dasharray:3 2;stroke:var(--water);stroke-width:1.838}
+#point{position:absolute;width:8%;aspect-ratio:1;border:1.4px solid #fff;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 3px #030f1961,inset 0 0 0 2px #00192396;display:none}
+#point span{position:absolute;top:50%;left:134%;font-size:clamp(11px,.98vw,17px);letter-spacing:.135em;background:#082131eb;color:#f2eacc;white-space:nowrap;padding:.34em .58em .44em .75em;transform:translateY(-50%);border-radius:1px}
+.wide #point{display:block}
+#divide{left:var(--divide);top:0;bottom:0;transform:translateX(-50%);width:1.6px;background:#f9f1df;box-shadow:0 0 7px #543612e0}
+#handle{display:grid;place-items:center;width:clamp(37px,3.04vw,54px);aspect-ratio:1;border-radius:50%;border:1.3px solid #fff3d3;color:#fff2d4;background:#071b24e8;position:absolute;top:64%;left:50%;transform:translate(-50%,-50%);box-shadow:0 .2em .7em #07162363}
+#handle svg{width:62%;height:62%}
+#eastern,#western{top:3.75%;padding:.3em .88em .39em;color:#eee9d8;background:#061421cc;font-size:.794rem;letter-spacing:.17em;line-height:1.61}
+#western{left:3.75%}#eastern{right:3.75%}
+#north{bottom:3.7%;right:4.1%;color:white;font:14px Georgia,serif;text-align:center;text-shadow:0 1px 3px #02131c}
+#north svg{width:19px;display:block;filter:drop-shadow(0 1px 2px #0006);margin-top:4px}
+#scale{left:4%;bottom:5.1%;text-align:center;text-shadow:0 1px 4px #041623,0 0 2px #041623;color:white;font:clamp(12px,1.14vw,17px) Georgia,serif}
+#scale:after{content:"";position:absolute;inset:auto 0 -.53rem;height:.41rem;border:1.3px solid white;border-top:0;box-shadow:0 1px 0 #041623}
+.channels{margin-top:1.06em;justify-content:space-between;position:relative;font-size:.863em;color:var(--blue)}
+.channels button{display:flex;align-items:center;gap:9px;min-height:33px}
+.channels button[aria-pressed=true],.channels button:hover{color:var(--gold)}
+.channels .icon{width:1.05em;height:1.05em}
+article{max-width:32rem}
+.switcher{gap:2.16em;border-bottom:1px solid var(--line);margin-bottom:clamp(1.26em,3.3dvh,2.72em);color:var(--blue);font-size:1.02em}
+.switcher button{padding:.75em .25em .92em;letter-spacing:.187em;position:relative}
+.switcher button[aria-pressed=true]{color:var(--gold)}
+.switcher button[aria-pressed=true]:after{content:'';position:absolute;inset:auto 0 -1px;border-bottom:2px solid var(--gold)}
+h1{font-size:clamp(28px,2.89vw,58px);letter-spacing:.138em;line-height:1.375;margin-bottom:.52em}
+article p,dialog p{font-size:1em;line-height:1.965;letter-spacing:.058em;text-align:justify;color:#dfe8e7}
+.key{gap:1em 1.4em;margin:1.24em 0 .56em;flex-wrap:wrap;font-size:.881em}
+.layer{min-height:40px;gap:.66em;position:relative;white-space:nowrap}
+.layer:before{content:'';width:1.64em;border-top:2px solid var(--outline)}
+#observed:before{border-top:2px dashed var(--water)}
+#modern:before{border-top:1.4px solid #fff}
+body.wide #modern:before{border-top:2px dashed var(--water)}
+.layer[aria-pressed=false]{opacity:.6}
+.layer[aria-pressed=false]:before{opacity:.23}
+.layers{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-block:clamp(.91em,2.29dvh,1.823em);margin-bottom:1em}
+.adjust,.points{justify-content:space-between;margin-bottom:.86em;color:var(--gold)}
+.adjust output{font:1.28em Georgia,serif;font-variant-numeric:tabular-nums;color:var(--water)}
+.levels{gap:.63em}
+.levels button,.points button{height:2.52em;flex:1;border:1px solid var(--line);font:1.01em Georgia,serif;font-variant-numeric:tabular-nums;letter-spacing:.022em;color:var(--blue);border-radius:2px}
+.levels button[aria-pressed=true],.points button[aria-pressed=true],.levels button:hover,.points button:hover{background:#29535e78;border-color:#a1d8d6c4;color:#f4fbec}
+#overlap,#context{color:#d6e3e6;margin-top:1.37em;font-size:.896em;line-height:1.9}
+#overlap b{font-weight:500;color:var(--gold)}
+.points{gap:.76em}
+.points button{font:.91rem Book,serif;height:2.86em;letter-spacing:.112em}
+.links{gap:1.43em;color:#eccc8d;font-size:.88rem}
+.links button,.links a{min-height:41px;display:inline-flex;align-items:center;gap:9px}
+footer{color:#a9c3cf;border-top:1px solid var(--line);font-size:max(11px,.716em);letter-spacing:.024em;gap:.63em 2em;line-height:1.68;justify-content:space-between;padding-top:1.19em;flex-wrap:wrap}
+footer a{letter-spacing:inherit}
+dialog{width:min(90vw,42rem);border:1px solid #8a9d9d85;padding:2.17em 2em 2em;color:var(--paper);background:#0b2230;max-height:84dvh}
+dialog::backdrop{background:#041623cc;backdrop-filter:blur(6px)}
+dialog h2{font:1.86rem Book,serif;letter-spacing:.19em}
+dialog h3{font:1.08rem Book,serif;color:var(--gold);margin:1.69em 0 .527em}
+dialog p{font-size:.95em;margin-block:.69em}
+dialog p a{color:var(--gold);text-decoration:underline;text-underline-offset:.29em}
+dialog form{position:sticky;top:0;float:right}
+dialog form button{display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;width:41px;aspect-ratio:1;background:var(--lake)}
+dialog small{display:block;font-family:Georgia,serif;font-size:.861rem;line-height:1.58;letter-spacing:.04em;color:#b6cdd5}
+@media(max-width:1100px){
+ main{gap:4vw} .brand span{font-size:14px}.key{gap:0 1.31em;font-size:13px}
+ .levels{gap:.48em}.levels button{font-size:14px}.layer:before{width:1.21em}
+}
+@media(max-width:875px),(max-aspect-ratio:8/9){
+ :root{font-size:clamp(14px,2.17vw,18px)} header{padding-block:7px 16px}nav{font-size:13px;gap:1.55em}
+ .brand span{display:none}.brand strong{font-size:28px}.brand{gap:12px}
+ main{display:flex;flex-direction:column;max-width:670px;gap:0;padding-top:0;padding-bottom:20px;position:relative}
+ article{max-width:none;width:100%}
+ .switcher{justify-content:space-around;border:0;margin-bottom:1em;font-size:1.023em}
+ .switcher button{padding-top:1em;padding-bottom:.613em}
+ figure{order:2;margin-top:1.18em}.channels{margin-top:.75em}
+ article{display:contents}h1{order:1;font-size:1.98em;text-align:center;margin:.265em 0 0;display:none}
+ article>p{order:3;margin:.98em 0 .39em}
+ .key{order:4;width:100%;font-size:13px;gap:0 1.4em;margin:.17em 0 .46em}
+ .layers{order:5;width:100%;padding-block:1.29em}
+ .links{order:6;width:100%;margin-top:-.54em}
+ footer{font-size:11px;gap:4px}#eastern,#western{font-size:.855rem}.channels button{font-size:.9rem}
+ figure{margin-top:.218em}
+}
+@media(max-width:506px){
+ header{gap:.8em;padding-block:.23em 1.21em}.brand strong{font-size:26px}nav .icon{display:none}nav a{letter-spacing:.064em}
+ .levels button{font-size:15px;height:2.722em}
+ .layer{gap:.439em}.layer:before{width:1.37em}.key{gap:0;justify-content:space-between}body.wide .key{justify-content:start;gap:2.86em}
+ dialog{padding:1.49em}dialog h2{font-size:1.664rem}dialog p{font-size:14px}
+}
+@media(max-width:372px){.brand .seal{display:none}.brand strong{font-size:23px}nav{font-size:12px;gap:1.171em}.key{font-size:11.8px}.levels button{font-size:13px}}
+@media(max-height:550px) and (min-width:650px) and (min-aspect-ratio:3/2){
+ :root{font-size:13px}header{padding:0 0 .78em} .brand strong{font-size:22px}.brand .seal{display:none}
+ main{display:grid;grid-template-columns:minmax(290px,41vw) 1fr;width:100%;max-width:none;gap:3vw;padding-block:15px}
+ article{display:block}figure{order:initial;margin:0}
+ .switcher{margin-bottom:.8em;font-size:14px}.switcher button{padding:.33em 0 .55em}
+ h1{display:none}article>p{margin:.5em 0;font-size:13px;line-height:1.78}
+ .levels button{font-size:13px}.layer{gap:5px;min-height:33px}.key{gap:0;justify-content:space-between;font-size:12px}
+ .layers{margin-bottom:.62em;padding-block:.82em}.adjust{margin-bottom:.36em}
+ #overlap,#context{margin-top:.798em}.links{font-size:12px}.channels button{font-size:12px}
+ footer{font-size:10px}
+}
+body.in-game{padding-block:max(env(safe-area-inset-top),8px) 12px}
+.in-game main{padding-top:clamp(5px,1.8dvh,28px)}
+@media(min-width:876px) and (min-aspect-ratio:8/9){
+ .in-game main{grid-template-columns:minmax(393px,min(51vw,82dvh,830px)) minmax(0,1fr)}
+}
+</style></head>
+<body>
+<header>
+ <div class="brand"><strong>湖心亭看雪</strong><i class="seal">取景</i><span>今昔叠图</span></div>
+ <nav>
+  <a href="./index.html#19"><svg class="icon" viewBox="0 0 24 24"><path d="M20 12H4m7 7-7-7 7-7"/></svg>西湖图录</a>
+  <a id="play" href="../Huxinting.html">拏舟入雪<svg class="icon" viewBox="0 0 24 24"><path d="M3 12h18M13 4l8 8-8 8"/></svg></a>
+ </nav>
+</header>
+<main>
+ <figure>
+  <div id="glass" tabindex="0" role="slider" aria-label="卫星图占画面比例，左右拖动或按方向键" aria-valuemin="0" aria-valuemax="100" aria-valuenow="43">
+   <img id="render" draggable="false" alt=""><img id="sat" draggable="false" alt="">
+   <svg viewBox="0 0 1000 1000" id="edges" aria-hidden="true">
+    <path id="shore"/><path id="trace"/><path id="base"/>
+   </svg>
+   <div id="overlay"><div id="point"><span></span></div></div>
+   <span id="western">卫星影像</span>
+   <span id="eastern">雪夜模型</span>
+   <span id="north">N<svg viewBox="0 0 20 25"><path d="M10 1 1 24 10 18 19 24Z" fill="#e8e3cb"/><path d="M10 1 10 18 19 24Z" fill="#7d9e9d"/></svg></span>
+   <span id="scale"></span>
+   <div id="divide"><span id="handle"><svg class="icon" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></div>
+  </div>
+  <figcaption class="channels">
+   <button data-at="100">只看卫星</button>
+   <button data-at="50" aria-label="左右拖动，点击回到正中"><svg class="icon" viewBox="0 0 24 24"><path d="M2 12h20M8 6l-6 6 6 6m8-12 6 6-6 6"/></svg>拖动比对</button>
+   <button data-at="0">只看模型</button>
+  </figcaption>
+ </figure>
+ <article>
+  <div role="group" aria-label="叠图比例" class="switcher">
+   <button id="island" aria-pressed="true">湖心岛</button>
+   <button id="lake" aria-pressed="false">整座西湖</button>
+  </div>
+  <h1>亭在何处</h1>
+  <p id="intro"></p>
+  <div class="key" role="group" aria-label="叠印图层">
+   <button class="layer" id="mapped" aria-pressed="true">地图岸线</button>
+   <button class="layer" id="observed" aria-pressed="true">水体边界</button>
+   <button class="layer" id="modern" aria-pressed="true">现存亭址</button>
+  </div>
+  <section class="layers" id="near">
+   <div class="adjust"><span>水体指数阈值</span><output for="levels" id="reading"></output></div>
+   <div class="levels" id="levels" role="group" aria-label="水体指数阈值"></div>
+   <p id="overlap" aria-live="polite"></p>
+  </section>
+  <section class="layers" hidden id="far">
+   <div class="points" role="group" aria-label="找一处看">
+    <button data-find="0">阮公墩</button><button data-find="1">压堤桥</button><button data-find="2">小瀛洲</button>
+   </div>
+   <p id="context" aria-live="polite"></p>
+  </section>
+  <div class="links">
+   <button id="source"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6m0-10h.1"/></svg>读图与出处</button>
+   <a href="#" id="dataset" download="西湖叠图数据.json"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M3 15v5h18v-5"/></svg>存叠图数据</a>
+  </div>
+ </article>
+</main>
+<footer>
+ <span>上北下南　·　同一坐标，同一比例</span>
+ <span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a>　·　Copernicus DEM　·　Contains modified Copernicus Sentinel data 2024</span>
+</footer>
+<dialog id="detail" aria-labelledby="explanation">
+ <form method="dialog"><button autofocus aria-label="关闭"><svg class="icon" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button></form>
+ <h2 id="explanation">读图与出处</h2>
+ <h3>一处亭址，两种时间</h3>
+ <p>左边是 2024 年 3 月 3 日的 <a target="_blank" rel="noopener" href="https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_51RTP_20240303_0_L2A">Sentinel-2 L2A 卫星影像</a>。右边是游戏里的 Blender 布景，换成朝北的正交俯拍，去掉了湖雾。水系、山形据现代资料，明末的阁、树、舟与雪据文字想象。</p>
+ <p>左右拖动图面比对。键盘聚焦图面后按左右键微调，Home 与 End 键看两端。点图例可隐去对应的线。近图宽 132 米，全图宽 4,180 米。</p>
+ <h3>金线、白框与蓝线</h3>
+ <p>金线取自 <a href="https://www.openstreetmap.org/relation/2308774" target="_blank" rel="noopener">OpenStreetMap 西湖水系</a>与<a href="https://www.openstreetmap.org/way/4337963" target="_blank" rel="noopener">岛岸</a>。近图的白框是<a href="https://www.openstreetmap.org/way/30086285" target="_blank" rel="noopener">现存建筑图斑</a>，约 14.8 × 12.1 米。模型采用相同的朝向，屋檐向外挑出。全图以蓝色虚线标出后世增筑的阮公墩。</p>
+ <p>投影采用 WGS84 椭球的局部等距方位投影。以今日亭阁图斑的质心为原点，东经 120.139663°、北纬 30.248587°。地图中相隔的米数是平面距离。</p>
+ <h3>十米一格，能看清多少</h3>
+ <p>近图的蓝色虚线来自卫星。水体指数 NDWI 等于绿光与近红外反射值之差，除以两者之和。这里把低于阈值的像元暂作陆地。阈值调高，陆地范围通常会扩大。</p>
+ <p>取距原点 95 米内所有原始像元的中心，按地图岛界与水体指数各判一次。用两者同时判为陆地的点数，除以至少有一边判为陆地的点数，得到交并比。默认阈值为零。重叠的比例用来比较两种划法，不能当作复原准确率。</p>
+ <p>十米像元可能同时包含树冠、阴影、岸石与水。放大图保留原色格，阈值来自原始波段。没有按卫星像元去修改梁柱、檐角或明末岸线。</p>
+ <h3>资料与许可</h3>
+ <p><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a>，衍生矢量数据按 ODbL 1.0 提供。页面可离线存下叠图用的坐标和等值线。游戏「取景记」与<a target="_blank" rel="noopener" href="../Snowbook.pdf#page=27">随行册</a>另列史料。</p>
+ <small>Contains modified Copernicus Sentinel data 2024. Sentinel-2 imagery via Element 84 Earth Search, S2A 51RTP, 3 March 2024. Terrain and its renderings produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA. All rights reserved.</small>
+</dialog>
+<script>
+'use strict'
+const source=__SOURCE__
+const photos=__SCENES__
+const {data,layers}=source
+const $=s=>document.querySelector(s)
+const glass=$('#glass')
+const buttons=Array.from(document.querySelectorAll('.channels button'))
+const embedded=document.body.classList.contains('in-game')
+if(!embedded&&location.protocol!=='file:')$('#play').href='../'
+const pressed=(el,n)=>el.setAttribute('aria-pressed',String(n))
+let side='island',ratio=43,index=2,point=0
+const toggle={island:{mapped:true,observed:true,modern:true},lake:{mapped:false,modern:true}}
+function split(n){
+ ratio=Math.max(0,Math.min(100,n))
+ glass.style.setProperty('--divide',ratio+'%')
+ glass.setAttribute('aria-valuenow',Math.round(ratio))
+ glass.setAttribute('aria-valuetext','卫星占 '+Math.round(ratio)+'%，模型占 '+Math.round(100-ratio)+'%')
+ $('#western').hidden=ratio<31
+ $('#eastern').hidden=ratio>69
+ $('#divide').hidden=ratio===0||ratio===100
+ for(const btn of buttons)pressed(btn,+btn.dataset.at===ratio)
+}
+for(const b of buttons)b.onclick=()=>split(+b.dataset.at)
+let pointer
+function drag(e){
+ const bounds=glass.getBoundingClientRect()
+ split((e.clientX-bounds.left)*100/bounds.width)
+}
+glass.onpointerdown=e=>{
+ if(pointer!=null||e.button!==0)return
+ pointer=e.pointerId
+ glass.setPointerCapture(pointer)
+ drag(e)
+}
+glass.onpointermove=e=>{if(pointer===e.pointerId)drag(e)}
+glass.onpointerup=glass.onpointercancel=glass.onlostpointercapture=e=>{if(e.pointerId===pointer)pointer=null}
+glass.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey)return
+ const to={ArrowLeft:ratio-2,ArrowRight:ratio+2,ArrowDown:ratio-2,ArrowUp:ratio+2,Home:0,End:100,PageUp:ratio+10,PageDown:ratio-10}
+ if(!Object.hasOwn(to,e.key))return
+ e.preventDefault()
+ split(to[e.key])
+})
+function locate([e,n]){
+ const {centre,width}=data.framing[side]
+ return [500+1000*(e-centre[0])/width,500-1000*(n-centre[1])/width]
+}
+const path=pts=>'M'+pts.map(p=>locate(p).map(n=>n.toFixed(2)).join(',')).join('L')
+const spots=[
+ [[-276,26],'阮公墩','清嘉庆年间才有了阮公墩。在卫星图上，湖心亭西边有片小小的绿洲。把分界线向左拖。在故事的年代，那里还是水。'],
+ [layers.bridge,'压堤桥','这一道南北长线是苏堤。压堤桥在六桥中间，由南往北数第四座。游戏沿今天的堤线找桥心，树木的疏密取意于张岱的文字。'],
+ [[88,-813],'小瀛洲','小瀛洲环出一池水。岛岸参照今天的轮廓。曲堤、朱栏和池边的小亭，借了《西湖梦寻》里放生池的景。']
+]
+function focusPoint(n){
+ point=n
+ const [centre,title,prose]=spots[n]
+ const [x,y]=locate(centre)
+ $('#point').style.left=x/10+'%'
+ $('#point').style.top=y/10+'%'
+ $('#point span').textContent=title
+ $('#context').textContent=prose
+ for(const b of document.querySelectorAll('.points button'))pressed(b,+b.dataset.find===point)
+}
+for(const b of document.querySelectorAll('.points button'))b.onclick=()=>focusPoint(+b.dataset.find)
+function visibility(){
+ const flags=toggle[side]
+ for(const [button,geom] of [['mapped','shore'],['observed','trace'],['modern','base']]){
+  pressed($('#'+button),!!flags[button])
+  $('#'+geom).style.display=flags[button]?'':'none'
+ }
+}
+for(const b of document.querySelectorAll('.layer'))b.onclick=()=>{
+ const flags=toggle[side]
+ flags[b.id]=!flags[b.id]
+ visibility()
+}
+const num=n=>n===0?'0':(n<0?'−':'+')+Math.abs(n).toFixed(2)
+function threshold(i){
+ index=i
+ const {level,intersection,union,contours}=data.records[i]
+ const fraction=(100*intersection/union).toFixed(1)
+ $('#trace').setAttribute('d',contours.map(path).join(''))
+ $('#reading').textContent='NDWI　'+num(level)
+ $('#overlap').innerHTML='亭址周围，地图与卫星共圈出 <b>'+union+'</b> 个陆地采样点。其中 <b>'+intersection+'</b> 个重合，交并比为 <b>'+fraction+'%</b>。'
+ for(const b of $('#levels').children)pressed(b,+b.dataset.i===i)
+}
+data.records.forEach(({level},i)=>{
+ const b=document.createElement('button')
+ b.dataset.i=i
+ b.textContent=num(level)
+ b.onclick=()=>{
+  toggle.island.observed=true
+  threshold(i)
+  visibility()
+ }
+ $('#levels').append(b)
+})
+function show(view){
+ side=view
+ const whole=view==='lake'
+ const {scale,width}=data.framing[view]
+ document.body.classList.toggle('wide',whole)
+ $('#sat').src=photos[view][0]
+ $('#render').src=photos[view][1]
+ $('#near').hidden=$('#observed').hidden=whole
+ $('#far').hidden=!whole
+ $('#scale').textContent=scale+' m'
+ $('#scale').style.width=scale*100/width+'%'
+ pressed($('#lake'),whole);pressed($('#island'),!whole)
+ const contour=layers.island.outline
+ $('#shore').setAttribute('d',whole?[layers.outer,...layers.land,contour,...layers.nested].map(path).join(''):path(contour))
+ $('#base').setAttribute('d',path(whole?layers.later:layers.pavilion.corners))
+ $('#modern').textContent=whole?'后世阮公墩':'现存亭址'
+ $('h1').textContent=whole?'湖上少了一岛':'亭在何处'
+ $('#intro').textContent=whole?
+  '把今日的西湖和张岱笔下的雪夜叠在一起。先找两道长堤，再数一数外湖上的岛。模型保留现代水系的大致轮廓，省去了城中楼宇。':
+  '把分界线拉到亭前，白框是今日亭址。亭檐的长边从正东向北偏约十二度。卫星上每一格宽十米，认得岛岸，看不清一片瓦。'
+ if(whole)focusPoint(point)
+ else threshold(index)
+ visibility()
+ split(whole?62:43)
+}
+function setView(view){
+ if(!embedded)try{history.replaceState(null,'','#'+view)}catch{location.hash=view}
+ show(view)
+}
+$('#lake').onclick=()=>setView('lake')
+$('#island').onclick=()=>setView('island')
+const dialog=$('#detail')
+$('#source').onclick=()=>{dialog.showModal();dialog.scrollTop=0}
+dialog.addEventListener('click',e=>{
+ const r=dialog.getBoundingClientRect()
+ if(e.clientX<r.x||e.clientX>r.right||e.clientY<r.y||e.clientY>r.bottom)dialog.close()
+})
+$('#dataset').href=URL.createObjectURL(new Blob([JSON.stringify(source,null,2)],{type:'application/json;charset=utf-8'}))
+const init=()=>show(location.hash==='#lake'?'lake':'island')
+if(embedded)addEventListener('keydown',event=>{
+ if(event.key==='Escape'&&!event.repeat&&!dialog.open){
+  event.preventDefault()
+  parent.postMessage('close-west-lake-comparison','*')
+ }
+})
+else addEventListener('hashchange',init)
+init()
+</script></body></html>

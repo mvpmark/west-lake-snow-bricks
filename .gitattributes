@@ -1,0 +1,9 @@
+# Preserve the inventory byte for byte, including its UTF-8 BOM and CSV line endings.
+docs/Pieces.csv -text whitespace=cr-at-eol
+*.blend binary
+*.wasm binary
+*.snow binary
+*.gear binary
+*.webp binary
+*.woff2 binary
+*.bin binary

@@ -1,0 +1,7 @@
+numpy>=2
+scipy>=1.13
+matplotlib>=3.8
+pyproj>=3.6
+shapely>=2.1
+requests>=2
+rasterio>=1.4

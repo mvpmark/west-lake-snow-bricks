@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0b1925">
+<meta name="description" content="一粒一粒，搭起张岱的雪夜西湖。为一芥小舟选好船漆，拏舟入雪，或在拼搭台拆开亭、舟与人物。">
+<meta name="color-scheme" content="dark">
+<title>湖心亭看雪 · 积木西湖</title>
+<style>__CSS__</style>
+</head>
+<body data-view="home" aria-busy="true">
+<svg id="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+ <symbol id="ic-save" viewBox="0 0 24 24"><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4M12 3v12M7 10l5 5 5-5"/></symbol>
+ <symbol id="ic-load" viewBox="0 0 24 24"><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4M12 15V3M7 8l5-5 5 5"/></symbol>
+ <symbol id="ic-gears" viewBox="0 0 24 24"><path d="m9.8 2 .6 1.89c.89-.19 2.22-.19 3.17 0L14.2 2l2.84 1.17-.9 1.79c.88.55 1.93 1.58 2.44 2.48l1.83-.94L22 9.4l-2.2.94a7.12 7.12 0 0 1 .04 3.28l2.1.69-1.27 2.82-1.89-.91a9.99 9.99 0 0 1-2.5 2.52l.77 1.87L14.2 22l-.82-2.1a8.59 8.59 0 0 1-3.01-.02L9.68 22l-2.89-1.3.94-1.89a9.36 9.36 0 0 1-2.57-2.5l-1.8.78L2 14.2l2.08-.78a7.83 7.83 0 0 1 .042-3.117L2 9.61l1.34-3.02 1.91.87a9.93 9.93 0 0 1 2.47-2.48l-.87-1.82Z"/><circle cx="12" cy="12" r="4.25"/></symbol>
+ <symbol id="ic-handlight" viewBox="0 0 24 24"><path d="M8 4.3h8m-8 13h8M12 2v2m0 13.4v4.4m-1.7-1.5v1.2m3.4-1.2v1.2M8.4 4.4C2.6 6 2.5 15 8.5 17m7.1-12.6c5.8 1.6 5.9 10.6-.1 12.6M10.7 4.6C8 6.8 8 14.3 10.7 17m2.6-12.4C16 6.8 16 14.3 13.3 17M5 10.8h14"/></symbol>
+ <symbol id="ic-audio" viewBox="0 0 24 24">
+  <path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/>
+ </symbol>
+ <symbol id="ic-mute" viewBox="0 0 24 24"><path d="M3 10v4m4-5v9m5-4v7m0-18v5m5-2v7m4-3v4M3 3l18 18"/></symbol>
+ <symbol id="ic-full" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/></symbol>
+ <symbol id="ic-exit" viewBox="0 0 24 24"><path d="M9 3v6H3m12-6v6h6M9 21v-6H3m12 6v-6h6"/></symbol>
+ <symbol id="ic-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18m-18 6h13"/></symbol>
+ <symbol id="ic-book" viewBox="0 0 24 24"><path d="M3 5c4-1 7 .3 9 2v13c-2-2-5-3-9-2zm18 0c-4-1-7 .3-9 2v13c2-2 5-3 9-2z"/></symbol>
+ <symbol id="ic-eye" viewBox="0 0 24 24"><path d="M2 12Q12-.5 22 12Q12 24.5 2 12Z"/><circle cx="12" cy="12" r="3.6"/></symbol>
+ <symbol id="ic-rest" viewBox="0 0 24 24"><path d="M2.5 9Q12 20 21.5 9M6.3 12.4l-2.2 3m6-1.5-.7 3.7m4.5-3.8.8 3.7m3-5.2 2.4 3"/></symbol>
+ <symbol id="ic-pause" viewBox="0 0 24 24"><path d="M8 4v16m8-16v16" stroke-width="2.5"/></symbol>
+ <symbol id="ic-right" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+ <symbol id="ic-back" viewBox="0 0 24 24"><path d="M21 12H4m6-6-6 6 6 6"/></symbol>
+ <symbol id="ic-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+ <symbol id="ic-map" viewBox="0 0 24 24"><path d="M2 18l8-14 8 14m-4-7 3-4 5 11M6 12l2 1.5 2-2 2 1.5 2-1.5M2 19h20"/><circle cx="19" cy="4" r="1.4"/></symbol>
+ <symbol id="ic-seek" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/></symbol>
+ <symbol id="ic-snow" viewBox="0 0 24 24"><path d="M12 1v22M2.47 6.5l19.06 11m0-11-19.06 11M9 3.4l3 3 3-3m-6 17.2 3-3 3 3M3.11 10l4.1-1.1-1.1-4.1m14.78 5.2-4.1-1.1 1.1-4.1M3.11 14l4.1 1.1-1.1 4.1M20.89 14l-4.1 1.1 1.1 4.1"/></symbol>
+ <symbol id="ic-boat" viewBox="0 0 54 30">
+  <path d="M3 16Q26 20 51 14L45 22L36 24H14L7 21ZM4 27l10-15m0 0 3-5m-7 10 7-1m7 1v-3h7v3M39 16V4m-1 1h8m-2 0v2m-2 0h4v5h-4zm2 5v2"/>
+  <path d="M17 27h8m3 0h16M13 20h1m4 1h1m4 0h1m4 0h1m4-.5h1m4-1h1"/>
+ </symbol>
+ <symbol id="ic-next" viewBox="0 0 24 24"><path d="M5 5l10 7-10 7ZM19 5v14"/></symbol>
+ <symbol id="ic-cycle" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 1 3 6.5M3.4 5.3l.2 7.2 6-2"/></symbol>
+ <symbol id="ic-walk" viewBox="0 0 24 24"><path d="M4 21c10-9 13-6 13-12A4 4 0 0 0 9 9c0 3-3 4-5 4M15 3l3 1 2-1"/></symbol>
+ <symbol id="ic-frame" viewBox="0 0 24 24"><path d="M4 8V4h4m8 0h4v4m0 8v4h-4M8 20H4v-4M3 12h3m12 0h3M12 3v3m0 12v3"/><circle cx="12" cy="12" r="4.6"/></symbol>
+ <symbol id="ic-block" viewBox="0 0 32 28"><path d="M2 11 17 4l13 6v10l-15 7-13-6zM2 11l13 6 15-7m-15 7v10"/><g fill="currentColor" stroke="none"><ellipse cx="10" cy="10" rx="3.1" ry="1.53"/><ellipse cx="16.9" cy="6.8" rx="3.1" ry="1.53"/><ellipse cx="15.9" cy="12.9" rx="3.1" ry="1.53"/><ellipse cx="22.7" cy="9.55" rx="3.1" ry="1.53"/></g></symbol>
+ <symbol id="ic-stack" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5m-20 5 10 5 10-5"/></symbol>
+ <symbol id="ic-lamp" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2V.8M12 23v-2M1 12h2m18 0h2M5 5l-1-1m15 15 1 1M5 19l-1 1M19 5l1-1"/></symbol>
+ <symbol id="ic-zoom" viewBox="0 0 24 24"><path d="M2 12h20M12 2v20"/></symbol>
+ <symbol id="ic-out" viewBox="0 0 24 24"><path d="M2 12h20"/></symbol>
+ <symbol id="ic-lens" viewBox="0 0 24 24"><path d="M21 6h-4l-2-3H9L7 6H3a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1Z"/><circle cx="12" cy="12.7" r="4.1"/></symbol>
+ <symbol id="ic-spin" viewBox="0 0 24 24"><path d="m9.5 21 4-3.5-4-3.5m4 3.5H12C6 17.5 1 15 1 12c0-2 2-3.5 6-4.5m10 0c4 1 6 2.5 6 4.5 0 2-2 4-5 4.5M12 2v9"/></symbol>
+ <symbol id="ic-go" viewBox="0 0 24 24"><path d="m6 3 14 9-14 9z"/></symbol>
+ <symbol id="ic-ok" viewBox="0 0 24 24"><path d="m3 12 6 6L21 5" stroke-width="2.2"/></symbol>
+ </defs>
+</svg>
+<div id="stage">
+ <div id="lake"></div>
+ <div id="cover" aria-hidden="true"></div>
+ <canvas id="weather" aria-hidden="true"></canvas>
+ <div id="overcast"></div>
+ <div id="frost"></div>
+ <div id="shutter"></div>
+ <div id="dusk"></div>
+ <canvas id="stars" aria-hidden="true"></canvas>
+</div>
+<header id="tools">
+ <div id="chapter" hidden><span id="chapter-glyph"></span><i></i><span id="chapter-text"></span></div>
+ <div class="bar">
+  <button id="sound" class="orb" aria-label="关闭声音" title="声音 · M"><svg><use href="#ic-audio"/></svg></button>
+  <button id="full" class="orb" aria-label="全屏" title="全屏 · F"><svg><use href="#ic-full"/></svg></button>
+  <button id="menu" class="orb" aria-label="菜单" title="菜单 · Esc"><svg><use href="#ic-menu"/></svg></button>
+ </div>
+</header>
+<main>
+ <section id="home">
+  <div class="mast">
+   <div class="edition"><b></b><span>陶庵梦忆</span><i></i><span>卷三</span><em class="volume"><i class="red-brick" aria-hidden="true"></i>积木西湖</em></div>
+   <div class="hand">
+    <h1 aria-label="湖心亭看雪"><span>湖</span><span>心</span><span>亭</span><span>看</span><span>雪</span></h1>
+    <span class="chop">张岱</span>
+   </div>
+   <p class="verse">大雪三日，湖中人鸟声俱绝。</p>
+   <div class="boarding">
+    <button id="start" class="primary" disabled><svg class="skiff"><use href="#ic-boat"/></svg><span>正在备舟</span></button>
+    <button id="bench-open" class="bench-link" aria-haspopup="dialog" disabled><svg><use href="#ic-block"/></svg><span>拼搭台</span></button>
+    <button id="new" class="simple" hidden>从头再看</button>
+   </div>
+   <p id="startup" role="status"></p>
+  </div>
+  <nav class="home-foot">
+   <button class="simple" data-paper="article"><svg><use href="#ic-book"/></svg>读原文</button>
+   <b></b>
+   <button class="simple" data-paper="place"><svg><use href="#ic-map"/></svg>取景记</button>
+   <b></b>
+   <button class="simple" data-paper="play">如何游玩</button>
+  </nav>
+  <button class="simple garden-link" id="wander" hidden>重游西湖<svg><use href="#ic-right"/></svg></button>
+ </section>
+ <div id="interact" hidden>
+  <button id="scene-touch" aria-label="按住操作，或拖动视角" tabindex="-1"></button>
+  <div id="hud">
+   <aside id="screen-caption" aria-live="polite"><div id="speaker"></div><p id="line"></p></aside>
+   <div id="selections"></div>
+   <div id="holder" hidden>
+    <button id="action" aria-label="按住">
+     <svg class="action-ring" viewBox="0 0 84 84">
+      <circle cx="42" cy="42" r="39" class="ghost"/>
+      <circle cx="42" cy="42" r="34.25" class="ghost inside"/>
+      <path class="ticks" d="m42 0 2.7 3.4L42 7l-2.7-3.6zM0 42l3.4-2.7L7 42l-3.6 2.7zm84 0-3.4-2.7L77 42l3.6 2.7z"/>
+      <circle cx="42" cy="42" r="39" transform="rotate(-90 42 42)" id="fill" pathLength="1"/>
+     </svg>
+     <span></span>
+    </button>
+    <p id="instruction"></p>
+   </div>
+   <button id="other" class="choice" hidden></button>
+   <button id="quiet" class="simple" hidden><svg><use href="#ic-rest"/></svg><span>听雪</span></button>
+   <button id="next" class="simple" hidden>略过<svg><use href="#ic-next"/></svg></button>
+   <button id="clean" class="simple" hidden><svg><use href="#ic-eye"/></svg>藏字</button>
+  </div>
+  <div id="restore" hidden>轻点画面恢复文字</div>
+  <div id="end" hidden></div>
+  <div id="postface" hidden></div>
+  <div id="tour" hidden></div>
+ </div>
+</main>
+<div id="toast" role="status" hidden></div>
+<dialog id="bench" aria-label="积木拼搭台"></dialog>
+<dialog id="plates" aria-label="积木明信片"></dialog>
+<dialog id="page" aria-labelledby="page-title">
+ <div class="sheet">
+  <div class="book-head">
+   <div><span class="chop">西湖</span><h2 id="page-title">湖心亭看雪</h2></div>
+   <button id="close" class="orb" aria-label="合卷"><svg><use href="#ic-close"/></svg></button>
+  </div>
+  <div id="paper" tabindex="0"></div>
+  <div id="spine"></div>
+ </div>
+</dialog>
+<noscript>请在浏览器中开启 JavaScript 后重试。</noscript>
+__ENDING__
+<img id="enamel" alt="" hidden src="data:image/webp;base64,__SWITCHES__">
+<script id="scene-data" type="application/octet-stream">__MESH__</script>
+<script id="gear-data" type="application/octet-stream">__GEAR__</script>
+<script id="iris-data" type="application/octet-stream">__IRIS__</script>
+<script id="cpu-data" type="application/octet-stream">__CPU__</script>
+<script id="map-data" type="text/plain">__MAP__</script>
+<script id="relief-data" type="application/json">__RELIEF__</script>
+<script id="land-data" type="application/json">__LAND__</script>
+<script id="db-data" type="application/octet-stream">__DB__</script>
+<script id="sound-data" type="application/json">__SOUNDS__</script>
+<script id="rights" type="text/plain">__LICENSE__</script>
+<script>__BUNDLE__</script>
+</body>
+</html>

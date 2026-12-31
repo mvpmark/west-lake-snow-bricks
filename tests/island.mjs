@@ -1,0 +1,85 @@
+// Start at a tour camera, then use actual keyboard, mouse and touch events
+// to walk the island. No control input is injected into the navigation state.
+import {run} from './harness.mjs'
+import assert from 'node:assert/strict'
+const key=process.env.Q||'paper'
+await run(async(page,picture)=>{
+ const query=s=>page.locator(s)
+ const click=async s=>process.env.TOUCH?query(s).tap():query(s).click()
+ await page.evaluate(async key=>{
+  const n=window.__snow
+  n.freezeFrame=true
+  n.set('quality',key)
+  await n.start(true,true)
+  n.advance(.1)
+ },key)
+ await page.addStyleTag({content:'*,*::before,*::after{transition:none !important;animation:none !important}'})
+ const tick=(dt=.135,N=1)=>page.evaluate(({dt,N})=>{
+  const n=window.__snow
+  for(let i=1;i<N;i++){
+   n.atlas.move(dt)
+   n.inputs(dt)
+  }
+  n.advance(dt)
+  return n.walk.p
+ },{dt,N})
+ const snapshot=()=>page.evaluate(()=>window.__snow.walk.p)
+ await click('#walk')
+ const start=await tick(.18,3)
+ const pad=await query('#stick').boundingBox()
+ const a=pad.x+.5*pad.width,b=pad.y+.5*pad.height
+ await page.mouse.move(a,b)
+ await page.mouse.down()
+ await page.mouse.move(a,b-pad.height*.7,{steps:6})
+ const moved=await tick(.23,3)
+ assert.ok(moved.distance>1.23)
+ await page.mouse.up()
+ assert.equal((await tick(.27)).distance,moved.distance)
+ await page.keyboard.down('w')
+ const typed=await tick(.28,6)
+ await page.keyboard.up('w')
+ assert.ok(typed.y>moved.y+2.8)
+ await page.keyboard.down('ArrowRight')
+ await page.keyboard.down('e')
+ const rotated=await tick(.2,4)
+ assert.ok(rotated.yaw>start.yaw+1&&rotated.pitch>.5)
+ await page.keyboard.up('ArrowRight')
+ await page.keyboard.up('e')
+ await click('#stand')
+ const {width,height}=page.viewportSize()
+ const ground={x:Math.round(width*.514),y:Math.round(height*.656)}
+ if(process.env.TOUCH)await page.touchscreen.tap(ground.x,ground.y)
+ else await page.mouse.click(ground.x,ground.y)
+ assert.ok((await snapshot()).route.length>0)
+ const next=await tick(.13,6)
+ assert.ok(next.distance>typed.distance)
+ await page.keyboard.press('Space')
+ assert.equal((await snapshot()).route.length,0)
+ await click('[data-foot="1"]')
+ const p=await tick(.201,36)
+ assert.equal(p.stop,1)
+ assert.ok(p.route.length)
+ assert.ok(p.marks.length>12)
+ await picture('walk')
+ const plum=await tick(.27,121)
+ assert.ok(plum.route.length===0&&plum.zoom<18.2&&plum.zoom>=18)
+ assert.match(await query('.onfoot .here').innerText(),/梅下/)
+ await picture('blossom')
+ await click('#nearer')
+ const close=await tick(.27,4)
+ assert.ok(close.zoom<15)
+ await page.keyboard.press('6')
+ const north=await tick(.247,168)
+ assert.ok(north.zoom>42&&north.zoom<44&&north.y>26)
+ await picture('horizon')
+ await click('[data-foot="4"]')
+ const joint=await tick(.185,172)
+ assert.ok(joint.zoom!==north.zoom&&joint.distance>north.distance)
+ assert.equal(joint.route.length,0)
+ await picture('dinner')
+ await click('#exit-tour')
+ await query('#walk').waitFor()
+ await click('#exit-tour')
+ assert.equal(await query('body').getAttribute('data-view'),'home')
+ console.log('Island walk, stop, stick, keyboard, zoom, route and aim verified')
+})

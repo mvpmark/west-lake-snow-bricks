@@ -1,0 +1,33 @@
+;FFMETADATA1
+title=湖心亭看雪 · 归舟
+comment=第三卷 · 积木西湖　｜　https://juewu.vercel.app/　｜　Contains modified Copernicus Sentinel data 2024 · © OpenStreetMap contributors
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=12917
+title=船上的两个人
+[CHAPTER]
+TIMEBASE=1/1000
+START=12917
+END=22167
+title=痕、點、芥、粒
+[CHAPTER]
+TIMEBASE=1/1000
+START=22167
+END=28667
+title=一湖
+[CHAPTER]
+TIMEBASE=1/1000
+START=28667
+END=36625
+title=一念
+[CHAPTER]
+TIMEBASE=1/1000
+START=36625
+END=44125
+title=应无所住而生其心
+[CHAPTER]
+TIMEBASE=1/1000
+START=44125
+END=55500
+title=递火

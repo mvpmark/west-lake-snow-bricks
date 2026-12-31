@@ -1,0 +1,48 @@
+// Browser and file:/// gallery jump. The bookmark intentionally carries no
+// playthrough data. Verify a return and a reload on a previous partial build.
+import {run} from './harness.mjs'
+import assert from 'node:assert/strict'
+await run(async(p,shot,address)=>{
+ p.setDefaultTimeout(85000)
+ const open=async hash=>{
+  await p.goto(address+hash)
+  await p.reload({waitUntil:'load',timeout:80000})
+  await p.evaluate(()=>document.fonts.ready)
+ }
+ const read=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('westlake.taoan.v3.bench')))
+ await p.evaluate(()=>{
+  localStorage.setItem('westlake.taoan.v3.bench',JSON.stringify({steps:{boat:4,hall:3,bell:2},at:4}))
+ })
+ await open('#kit=hall&split=1')
+ const el=id=>p.locator('#bb-'+id)
+ await el('lookup').waitFor({state:'visible'})
+ await p.waitForFunction(()=>document.getElementById('bb-model').width>100)
+ assert.equal(await el('name').textContent(),'湖心亭')
+ assert.equal(await el('spread').inputValue(),'100')
+ assert.match(await el('build').innerText(),/接着拼/)
+ await shot('hall')
+ await el('build').click()
+ await el('tray').waitFor({state:'visible'})
+ assert.match(await el('step').innerText(),/04/)
+ await el('close').click()
+ assert.deepEqual((await read()).steps,{boat:4,hall:3,bell:2})
+ assert.ok(await p.locator('#bench-open').isVisible())
+ await open('#kit=bell')
+ await el('lookup').waitFor({state:'visible'})
+ assert.equal(await el('name').textContent(),'檐角铎')
+ assert.equal(await el('spread').inputValue(),'0')
+ await el('close').click()
+ await open('#kit=hall&part=3890')
+ await el('number').waitFor({state:'visible'})
+ assert.equal(await el('number').inputValue(),'3890')
+ assert.match(await el('course').locator('option:checked').textContent(),/斗拱/)
+ await shot('position')
+ await el('back').click()
+ assert.match(await el('part').innerText(),/3890/)
+ await el('close').click()
+ await open('#kit=unknown')
+ assert.ok(!await p.locator('#bench').isVisible())
+ assert.ok(await p.locator('#bench-open').isEnabled())
+ assert.deepEqual((await read()).steps,{boat:4,hall:3,bell:2})
+ console.log('DEEP LINK AND PROGRESS VERIFIED')
+})
